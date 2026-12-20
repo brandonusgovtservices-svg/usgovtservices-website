@@ -26,6 +26,7 @@ img, svg, video { max-width: 100%; height: auto; }
     gap: 6px 14px !important;
     flex-shrink: 1 !important;
   }
+  header nav > span[style*="width:1px"] { display: none !important; }
   header nav a[style*="padding:8px 16px"] { padding: 6px 12px !important; }
   header [style*="font-size:28px"] { font-size: 20px !important; }
   header svg[width="54"] { width: 36px; height: 41px; }
