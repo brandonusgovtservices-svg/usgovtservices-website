@@ -68,3 +68,14 @@ img, svg, video { max-width: 100%; height: auto; }
   body { overflow-wrap: anywhere; }
   header, header * { overflow-wrap: normal; }
 }
+
+/* Printable capability statements: let the letter-size sheet shrink to the
+   phone screen. Print output stays letter size. */
+@media screen and (max-width: 900px) {
+  doc-page {
+    min-width: 0 !important;
+    padding: 12px 8px !important;
+    --doc-page-w: 100% !important;
+    --doc-page-margin: 18px !important;
+  }
+}
