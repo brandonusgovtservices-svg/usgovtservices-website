@@ -1,0 +1,79 @@
+/* Phone and small-tablet layout for usgovtservices.com.
+   The pages are built with inline styles, so these rules use attribute
+   selectors and !important to override them below 900px. Desktop is untouched. */
+
+img, svg, video { max-width: 100%; height: auto; }
+
+@media (max-width: 900px) {
+  html, body { overflow-x: hidden; }
+
+  /* Header: let it grow and wrap instead of forcing a 1200px row */
+  header[style] {
+    position: sticky !important;
+    top: 0 !important;
+    height: auto !important;
+    padding: 10px 0 !important;
+  }
+  header > div[style] {
+    flex-wrap: wrap !important;
+    gap: 8px 16px !important;
+    padding: 0 16px !important;
+  }
+  header nav[style], header nav {
+    flex-wrap: wrap !important;
+    margin-left: 0 !important;
+    width: 100%;
+    gap: 6px 14px !important;
+    flex-shrink: 1 !important;
+  }
+  header nav > span[style*="width:1px"] { display: none !important; }
+  header nav a[style*="padding:8px 16px"] { padding: 6px 12px !important; }
+  header [style*="font-size:28px"] { font-size: 20px !important; }
+  header svg[width="54"] { width: 36px; height: 41px; }
+
+  /* The home page reserved 96px for the fixed header; the header is in the flow now */
+  section[style*="padding-top:96px"]:not(doc-page *) { padding-top: 24px !important; min-height: auto !important; }
+  section[style*="min-height:100vh"]:not(doc-page *) { min-height: auto !important; padding-top: 32px !important; }
+  section > div[style*="bottom:32px;left:50%"]:not(doc-page *) { display: none !important; }
+
+  /* Every multi-column grid becomes one column */
+  [style*="grid-template-columns"]:not(doc-page *) { grid-template-columns: 1fr !important; }
+  [style*="gap:48px"]:not(doc-page *), [style*="gap:56px"]:not(doc-page *), [style*="gap:64px"]:not(doc-page *), [style*="gap:80px"]:not(doc-page *) { gap: 28px !important; }
+
+  /* Container padding */
+  [style*="padding:0 40px"]:not(doc-page *), [style*="padding:0 48px"]:not(doc-page *) { padding-left: 20px !important; padding-right: 20px !important; }
+  [style*="padding:0 24px"]:not(doc-page *) { padding-left: 18px !important; padding-right: 18px !important; }
+  [style*="padding:60px 64px"]:not(doc-page *), [style*="padding:56px 64px"]:not(doc-page *), [style*="padding:64px"]:not(doc-page *) { padding: 36px 20px !important; }
+  [style*="padding:56px 48px 56px 0"]:not(doc-page *), [style*="padding:56px 0 56px 48px"]:not(doc-page *) {
+    padding: 32px 0 !important;
+    border-right: 0 !important;
+  }
+  section[style*="padding:96px 0"]:not(doc-page *), section[style*="padding:120px 0"]:not(doc-page *) { padding-top: 56px !important; padding-bottom: 56px !important; }
+  section[style*="padding:80px 0"]:not(doc-page *) { padding-top: 48px !important; padding-bottom: 48px !important; }
+
+  /* Fixed pixel widths that are wider than a phone */
+  [style*="width:440px"]:not(doc-page *), [style*="width:480px"]:not(doc-page *), [style*="width:520px"]:not(doc-page *), [style*="width:600px"]:not(doc-page *) { width: 100% !important; }
+  [style*="min-height:520px"]:not(doc-page *) { min-height: 300px !important; }
+  [style*="position:sticky;top:96px"]:not(doc-page *) { position: static !important; }
+
+  /* Type scale */
+  h1[style]:not(doc-page *) { font-size: clamp(34px, 9vw, 44px) !important; line-height: 1.1 !important; }
+  h2[style]:not(doc-page *) { font-size: clamp(26px, 7vw, 32px) !important; }
+  p[style*="font-size:22px"]:not(doc-page *), p[style*="font-size:20px"]:not(doc-page *) { font-size: 18px !important; }
+
+  /* Wide tables scroll inside their own box instead of widening the page */
+  table:not(doc-page *) { display: block; max-width: 100%; overflow-x: auto; }
+
+  /* Long codes (UEI, CAGE, NAICS) can break instead of overflowing */
+  body { overflow-wrap: anywhere; }
+  header, header * { overflow-wrap: normal; }
+}
+
+/* Printable capability statements keep their letter-size design on phones
+   and are scaled down to the screen width (pinch to zoom). Print is untouched. */
+@media screen and (max-width: 900px) { doc-page { zoom: 0.98; } }
+@media screen and (max-width: 768px) { doc-page { zoom: 0.84; } }
+@media screen and (max-width: 640px) { doc-page { zoom: 0.68; } }
+@media screen and (max-width: 520px) { doc-page { zoom: 0.56; } }
+@media screen and (max-width: 430px) { doc-page { zoom: 0.48; } }
+@media screen and (max-width: 380px) { doc-page { zoom: 0.43; } }
