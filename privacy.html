@@ -1,98 +1,281 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="mobile.css">
-  <link rel="canonical" href="https://usgovtservices.com/privacy.html">
-  <title>Privacy Policy | US Government Services LLC</title>
-  <meta name="description" content="Privacy Policy for the US Government Services LLC website." />
-  <link rel="icon" href="usgs-favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700&family=Spectral:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: 'Public Sans', -apple-system, Helvetica, sans-serif; color: #3F4A5C; background: #fff; line-height: 1.65; font-size: 17px; -webkit-font-smoothing: antialiased; }
-    h1, h2, h3 { font-family: 'Spectral', Georgia, serif; color: #0A2240; line-height: 1.18; font-weight: 600; }
-    a { color: inherit; text-decoration: none; }
-  </style>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>Privacy Policy | US Government Services LLC</title>
+<meta name="description" content="Privacy Policy for the US Government Services LLC website." />
+<link rel="canonical" href="https://usgovtservices.com/privacy.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a2244'/%3E%3Crect y='56' width='64' height='8' fill='%23b4232e'/%3E%3Cpath d='M32 8l6.2 12.6 13.9 2-10 9.8 2.4 13.8L32 39.7l-12.5 6.5 2.4-13.8-10-9.8 13.9-2z' fill='%23ffffff'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --navy:#0a2244; --blue:#0b5cad; --sky:#9cc4ea; --red:#b4232e;
+  --bg:#ffffff; --bg2:#f2f5f9; --ink:#14243a; --muted:#4c5f76; --line:#d7e0ec;
+  --max:1120px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0a1626;--bg2:#0f2038;--ink:#eaf1f9;--muted:#a9bcd2;--line:#24405f;--blue:#5ea3dd}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{display:block;max-width:100%}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+
+/* top bar + nav */
+.utility{background:var(--navy);color:#c3d5ea;font-size:.82rem}
+.utility .wrap{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+.utility b{color:#fff}
+header.site{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:28px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.brand-mark{width:42px;height:42px;background:var(--navy);display:grid;place-items:center;color:#fff;position:relative;flex-shrink:0}
+.brand-mark::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--red)}
+.brand-mark svg{width:24px;height:24px}
+.brand-text{line-height:1.12}
+.brand-text strong{display:block;font-size:.98rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase}
+.brand-text span{font-size:.68rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+nav.links{display:flex;gap:2px;margin-left:auto;align-items:center;flex-wrap:wrap}
+nav.links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 11px}
+nav.links a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#fff!important;text-decoration:none;font-weight:700;padding:13px 26px;border:2px solid var(--blue);font-size:.97rem;min-height:50px;text-align:center}
+.btn:hover{background:var(--navy);border-color:var(--navy)}
+.btn.white{background:#fff;color:var(--navy)!important;border-color:#fff}
+.btn.white:hover{background:#dcebfb;border-color:#dcebfb}
+.btn.outline{background:transparent;color:var(--blue)!important}
+.btn.outline:hover{background:var(--bg2);border-color:var(--blue)}
+.menu-btn{display:none;margin-left:auto;background:var(--bg2);border:1px solid var(--line);width:48px;height:48px;color:var(--ink);font-size:1.25rem;line-height:1}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:6px 24px 14px;background:var(--bg)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:13px 2px;color:var(--ink);text-decoration:none;font-weight:600;border-bottom:1px solid var(--line)}
+.mobile-menu a:last-child{border-bottom:0}
+@media(max-width:900px){nav.links{display:none}.menu-btn{display:block}.brand-text strong{font-size:.88rem}}
+
+/* hero: solid panel + photo, no overlay */
+.hero{background:var(--navy);color:#fff}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero-text{padding:72px 56px 72px 24px;max-width:600px;margin-left:auto;width:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.hero-kicker{color:var(--sky);font-weight:700;font-size:.85rem;margin:0 0 16px}
+h1{font-size:clamp(2.1rem,4.2vw,3.2rem);line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:0 0 20px}
+.hero-sub{color:#d3e2f2;font-size:1.1rem;margin:0 0 32px}
+.hero-photo{min-height:480px}
+.hero-art svg{display:block;width:100%;height:100%}
+.lane{border-top:2px solid var(--navy);padding-top:26px}
+@media (prefers-color-scheme:dark){.lane{border-top-color:var(--sky)}}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-text{padding:52px 24px 44px;margin:0;max-width:none}
+  .hero-photo{min-height:0;aspect-ratio:16/10}
+}
+
+/* identifiers */
+.id-strip{border-bottom:1px solid var(--line)}
+.id-grid{display:grid;grid-template-columns:1.3fr .65fr .65fr 1.15fr .85fr}
+.id-cell{padding:18px 18px 18px 0}
+.id-cell + .id-cell{border-left:1px solid var(--line);padding-left:18px}
+.id-cell small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.id-value{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-family:"IBM Plex Mono",monospace;font-size:.98rem;font-weight:600;word-break:normal}
+.copy-btn{background:var(--bg2);border:1px solid var(--line);color:var(--blue);font-size:.65rem;font-weight:700;letter-spacing:.06em;padding:4px 8px;min-height:28px}
+.copy-btn:hover{border-color:var(--blue)}
+.copy-btn.copied{background:#14532d;border-color:#22c55e;color:#d1fae5}
+@media(max-width:900px){
+  .id-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .id-cell{padding:14px 12px 14px 0;border-top:1px solid var(--line)}
+  .id-cell + .id-cell{border-left:0;padding-left:0}
+  .id-cell:nth-child(-n+2){border-top:0}
+  .id-cell:last-child{grid-column:span 2}
+}
+
+/* sections */
+section{padding:72px 0;scroll-margin-top:88px}
+section.alt{background:var(--bg2)}
+h2{font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.15;font-weight:800;letter-spacing:-.018em;margin:0 0 14px}
+.sec-intro{color:var(--muted);font-size:1.08rem;max-width:44em;margin:0 0 44px}
+@media(max-width:700px){section{padding:52px 0}}
+
+/* two lanes */
+.lanes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.lane .photo{aspect-ratio:16/10;margin-bottom:26px}
+.lane .photo img{width:100%;height:100%;object-fit:cover}
+.lane h3{font-size:1.5rem;font-weight:800;letter-spacing:-.015em;margin:0 0 10px}
+.lane p{color:var(--muted);margin:0 0 18px}
+.lane ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.lane li{padding:10px 0;border-bottom:1px solid var(--line);font-weight:600}
+.lane li span{display:block;font-weight:400;color:var(--muted);font-size:.94rem}
+@media(max-width:860px){.lanes{grid-template-columns:minmax(0,1fr);gap:48px}}
+
+.lead-lane{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;border-top:4px solid var(--red);padding-top:32px;margin-bottom:64px}
+.lead-lane h3{font-size:clamp(1.7rem,2.6vw,2.1rem);font-weight:800;letter-spacing:-.015em;line-height:1.15;margin:0 0 12px}
+.lead-lane p{color:var(--muted);font-size:1.08rem;margin:0 0 26px}
+.lead-lane ul{list-style:none;padding:0;margin:0}
+.lead-lane li{padding:12px 0;border-bottom:1px solid var(--line);font-weight:700}
+.lead-lane li:first-child{padding-top:0}
+.lead-lane li span{display:block;font-weight:400;color:var(--muted);font-size:.97rem}
+@media(max-width:860px){.lead-lane{grid-template-columns:minmax(0,1fr);gap:32px;margin-bottom:52px}.lead-lane .btn{width:100%}}
+
+/* capability statement downloads */
+.downloads{border-top:2px solid var(--navy)}
+@media (prefers-color-scheme:dark){.downloads{border-top-color:var(--sky)}}
+.download-row{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding:26px 0;border-bottom:1px solid var(--line)}
+.download-row h3{font-size:1.2rem;font-weight:800;margin:0 0 4px}
+.download-row p{color:var(--muted);margin:0;font-size:.97rem;max-width:38em}
+@media(max-width:640px){.download-row .btn{width:100%}}
+
+/* leadership */
+.leader-grid{display:grid;grid-template-columns:280px minmax(0,1fr);gap:52px;align-items:start}
+.leader-photo{margin:0}
+.leader-photo img{width:280px;max-width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;display:block}
+.leader-photo figcaption{padding-top:12px;font-size:.92rem;color:var(--muted)}
+.leader-photo figcaption b{display:block;color:var(--ink);font-size:1rem}
+.leader-name{font-size:1.65rem;font-weight:800;letter-spacing:-.015em;margin:0 0 4px}
+.leader-title{color:var(--blue);font-weight:700;margin:0 0 18px}
+.leader-grid p.bio{color:var(--muted);margin:0 0 16px;max-width:44em}
+.leader-grid p.bio strong{color:var(--ink)}
+@media(max-width:760px){.leader-grid{grid-template-columns:minmax(0,1fr);gap:32px}.leader-photo{max-width:280px}}
+
+/* award path */
+.award-lines{border-top:2px solid var(--navy);max-width:56em}
+@media (prefers-color-scheme:dark){.award-lines{border-top-color:var(--sky)}}
+.award-lines p{margin:0;padding:20px 0;border-bottom:1px solid var(--line);font-size:1.08rem}
+
+/* contact */
+.contact{background:var(--navy);color:#fff}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
+.contact .sec-intro{color:#c3d5ea;margin-bottom:32px}
+.contact-lines{border-top:1px solid rgba(255,255,255,.18)}
+.contact-line{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.18);flex-wrap:wrap}
+.contact-line small{color:#9cc4ea;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding-top:4px}
+.contact-line a,.contact-line b{color:#fff;font-weight:700;text-decoration:none;word-break:break-all;text-align:right}
+.contact-line a:hover{text-decoration:underline}
+.inquiry{background:#fff;color:#14243a;padding:34px}
+.inquiry h3{margin:0 0 8px;font-size:1.35rem;font-weight:800}
+.inquiry p{color:#4c5f76;margin:0 0 22px}
+.inquiry label{display:block;font-weight:700;font-size:.92rem;margin:0 0 8px}
+.inquiry select,.inquiry textarea{width:100%;font:inherit;padding:13px;border:1.5px solid #b9c9dc;background:#fff;color:#14243a;margin-bottom:18px;min-height:50px;border-radius:0}
+.inquiry textarea{min-height:104px;resize:vertical}
+.inquiry .btn{width:100%}
+.inquiry .hint{font-size:.86rem;color:#63788f;margin:14px 0 0;text-align:center}
+@media(max-width:860px){.contact-grid{grid-template-columns:minmax(0,1fr);gap:44px}.inquiry{padding:28px 24px}}
+
+/* footer */
+footer{background:#061831;color:#9db4cc;padding:44px 0 36px;font-size:.93rem}
+.foot-row{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between;align-items:center}
+footer .brand-text strong{color:#fff}
+footer p{margin:18px 0 0}
+footer a{color:#c3d5ea;text-decoration:none}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:26px;padding-top:22px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);background:var(--navy);color:#fff;font-weight:700;font-size:.94rem;padding:13px 24px;border-radius:999px;z-index:300;opacity:0;transition:all .3s;pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.hero-grid:not(:has(.hero-photo)){grid-template-columns:minmax(0,1fr);max-width:var(--max);margin:0 auto}
+.hero-grid:not(:has(.hero-photo)) .hero-text{max-width:860px;margin:0;padding:88px 24px}
+@media(max-width:860px){.hero-grid:not(:has(.hero-photo)) .hero-text{padding:52px 24px 44px}}
+.btn:not(.white){background:#0b5cad;border-color:#0b5cad}
+footer .brand-text span{color:#9db4cc}
+.contact-line .who{text-align:right}.who b,.who em,.who a{display:block}.who em{font-style:normal;color:#c3d5ea;font-size:.92rem}
+.contact-line b{text-align:right}
+@media(max-width:480px){.contact-line{flex-direction:column;gap:4px}.contact-line .who,.contact-line a,.contact-line b{text-align:left}}
+.legal{max-width:760px}.legal h2{font-size:1.4rem;margin:40px 0 12px}.legal p,.legal li{color:var(--muted)}.legal ul{padding-left:22px}
+.page-head{background:var(--navy);color:#fff;padding:56px 0}.page-head h1{margin:0 0 10px}.page-head p{margin:0;color:#d3e2f2;font-size:1.1rem}
+</style>
 </head>
 <body>
-
-<div style="height:5px;background:#B22234;width:100%;"></div>
-<header style="position:sticky;top:0;z-index:100;background:rgba(7,26,51,.97);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.07);">
-  <div style="width:100%;max-width:1160px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:68px;">
-    <a href="index.html" style="display:flex;align-items:center;gap:11px;text-decoration:none;flex-shrink:0;">
-      <span style="background:#fff;border-radius:7px;padding:5px 6px;display:inline-flex;line-height:0;"><svg width="28" height="32" viewBox="0 0 100 112"><defs><clipPath id="sh-pr-h"><path d="M50 4 L92 18 V52 C92 82 73 100 50 110 C27 100 8 82 8 52 V18 Z"/></clipPath></defs><g clip-path="url(#sh-pr-h)"><rect width="100" height="112" fill="#fff"/><rect x="0" y="42" width="14.3" height="70" fill="#B22234"/><rect x="28.6" y="42" width="14.3" height="70" fill="#B22234"/><rect x="57.2" y="42" width="14.3" height="70" fill="#B22234"/><rect x="85.8" y="42" width="14.3" height="70" fill="#B22234"/><rect width="100" height="44" fill="#0A2240"/><polygon fill="#fff" points="50,12 52.8,20.1 61.4,20.3 54.6,25.5 57.1,33.7 50,28.8 42.9,33.7 45.4,25.5 38.6,20.3 47.2,20.1"/></g><path d="M50 4 L92 18 V52 C92 82 73 100 50 110 C27 100 8 82 8 52 V18 Z" fill="none" stroke="#0A2240" stroke-width="3"/></svg></span>
-      <span style="font-family:'Spectral',Georgia,serif;color:#fff;font-size:17px;font-weight:700;line-height:1.2;">US GOVERNMENT <span style="border-bottom:3px solid #B22234;padding-bottom:1px;">SERVICES</span></span>
-    </a>
-    <nav style="display:flex;gap:28px;align-items:center;">
-      <a href="index.html" style="color:rgba(255,255,255,.72);font-size:14px;font-weight:500;" style-hover="color:#fff;">Home</a>
-      <a href="about.html" style="color:rgba(255,255,255,.72);font-size:14px;font-weight:500;" style-hover="color:#fff;">About &amp; Services</a>
-      <a href="federal-buyers.html" style="color:rgba(255,255,255,.72);font-size:14px;font-weight:500;" style-hover="color:#fff;">Federal Buyers</a>
-      <a href="capability-statement.html" style="color:rgba(255,255,255,.72);font-size:14px;font-weight:500;" style-hover="color:#fff;">Capability Statement</a>
-      <a href="index.html#contact" style="background:#B22234;color:#fff;font-size:13.5px;font-weight:600;padding:8px 18px;border-radius:6px;" style-hover="background:#8E1B2C;">Request a Briefing</a>
-    </nav>
+<div class="utility">
+  <div class="wrap">
+    <div><b>SBA-Certified SDVOSB</b> &nbsp;·&nbsp; SAM.gov active through Oct 26, 2027</div>
   </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="/#top" aria-label="US Government Services LLC home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95L12 2.6z"/></svg></span>
+      <span class="brand-text"><strong>US Government Services</strong><span>LLC &nbsp;·&nbsp; SDVOSB</span></span>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="/#services">Services</a>
+      <a href="/#capability-statements">Capability Statements</a>
+      <a href="/#leadership">Leadership</a>
+      <a href="/#award-path">Sole Source</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">☰</button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+    <a href="/#services">Services</a>
+    <a href="/#capability-statements">Capability Statements</a>
+    <a href="/#leadership">Leadership</a>
+    <a href="/#award-path">Sole Source</a>
+    <a href="/#contact">Contact</a>
+  </nav>
 </header>
 
-<section style="background:linear-gradient(148deg,#0A2240 0%,#071A33 100%);color:#fff;padding:72px 0;">
-  <div style="width:100%;max-width:1160px;margin:0 auto;padding:0 24px;">
-    <div style="font-size:11.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:10px;">Legal</div>
-    <h1 style="font-size:44px;color:#fff;margin-bottom:12px;">Privacy Policy</h1>
-    <p style="font-size:18px;color:rgba(255,255,255,.75);max-width:480px;">How US Government Services LLC handles your information.</p>
-  </div>
-</section>
 
-<section style="padding:80px 0 96px;">
-  <div style="width:100%;max-width:1160px;margin:0 auto;padding:0 24px;">
-    <div style="max-width:760px;">
-      <p style="font-size:16px;color:#6B7688;font-style:italic;margin-bottom:8px;">Effective date: 2026.</p>
+<main>
+<div class="page-head"><div class="wrap"><h1>Privacy Policy</h1><p>How US Government Services LLC handles your information.</p></div></div>
+<section><div class="wrap legal">
+<p>Effective date: 2026.</p>
 
-      <h2 style="font-size:26px;color:#0A2240;margin-bottom:14px;margin-top:40px;">Information we collect</h2>
-      <p style="font-size:17px;color:#3F4A5C;line-height:1.72;margin-bottom:18px;">This website collects only the information you choose to share with us — primarily through email (john@usgovtservices.com) or telephone ((703) 646-8981). We do not require account creation, and we do not gate downloads behind email forms.</p>
+      <h2>Information we collect</h2>
+      <p>This website collects only the information you choose to share with us — primarily through email (john@usgovtservices.com) or telephone ((703) 646-8981). We do not require account creation, and we do not gate downloads behind email forms.</p>
 
-      <h2 style="font-size:26px;color:#0A2240;margin-bottom:14px;margin-top:40px;">How we use information</h2>
-      <p style="font-size:17px;color:#3F4A5C;line-height:1.72;margin-bottom:18px;">Information you share with us by email or phone is used solely to respond to your inquiry, evaluate potential contracting or teaming opportunities, and maintain professional records of our correspondence. We do not sell, rent, or share your information with third parties for marketing purposes.</p>
+      <h2>How we use information</h2>
+      <p>Information you share with us by email or phone is used solely to respond to your inquiry, evaluate potential contracting or teaming opportunities, and maintain professional records of our correspondence. We do not sell, rent, or share your information with third parties for marketing purposes.</p>
 
-      <h2 style="font-size:26px;color:#0A2240;margin-bottom:14px;margin-top:40px;">Cookies &amp; analytics</h2>
-      <p style="font-size:17px;color:#3F4A5C;line-height:1.72;margin-bottom:18px;">This website does not deploy non-essential cookies or third-party analytics scripts by default. If we add web analytics in the future, we will update this policy and provide a cookie notice in accordance with applicable law.</p>
+      <h2>Cookies &amp; analytics</h2>
+      <p>This website does not deploy non-essential cookies or third-party analytics scripts by default. If we add web analytics in the future, we will update this policy and provide a cookie notice in accordance with applicable law.</p>
 
-      <h2 style="font-size:26px;color:#0A2240;margin-bottom:14px;margin-top:40px;">Server logs</h2>
-      <p style="font-size:17px;color:#3F4A5C;line-height:1.72;margin-bottom:18px;">Our hosting provider may automatically record standard server log information (IP address, browser type, referring page, timestamp) for security, troubleshooting, and operational purposes. We do not use this information to identify individual visitors.</p>
+      <h2>Server logs</h2>
+      <p>Our hosting provider may automatically record standard server log information (IP address, browser type, referring page, timestamp) for security, troubleshooting, and operational purposes. We do not use this information to identify individual visitors.</p>
 
-      <h2 style="font-size:26px;color:#0A2240;margin-bottom:14px;margin-top:40px;">Federal-contract data</h2>
-      <p style="font-size:17px;color:#3F4A5C;line-height:1.72;margin-bottom:18px;">Information you provide in connection with a federal procurement or contract is governed by the applicable contract terms and federal regulations, including the Federal Acquisition Regulation (FAR) and any agency-specific rules. Procurement-sensitive information is handled accordingly.</p>
+      <h2>Federal-contract data</h2>
+      <p>Information you provide in connection with a federal procurement or contract is governed by the applicable contract terms and federal regulations, including the Federal Acquisition Regulation (FAR) and any agency-specific rules. Procurement-sensitive information is handled accordingly.</p>
 
-      <h2 style="font-size:26px;color:#0A2240;margin-bottom:14px;margin-top:40px;">Security</h2>
-      <p style="font-size:17px;color:#3F4A5C;line-height:1.72;margin-bottom:18px;">We follow reasonable administrative, technical, and physical safeguards to protect the information you share with us. No method of transmission over the internet is fully secure; if you have particularly sensitive information, please contact us by phone.</p>
+      <h2>Security</h2>
+      <p>We follow reasonable administrative, technical, and physical safeguards to protect the information you share with us. No method of transmission over the internet is fully secure; if you have particularly sensitive information, please contact us by phone.</p>
 
-      <h2 style="font-size:26px;color:#0A2240;margin-bottom:14px;margin-top:40px;">Your choices</h2>
-      <p style="font-size:17px;color:#3F4A5C;line-height:1.72;margin-bottom:18px;">You may request a copy of information we have on file for you, ask us to correct it, or ask us to delete it (subject to records-retention requirements). Send requests to <a href="mailto:john@usgovtservices.com" style="color:#B22234;font-weight:600;" style-hover="text-decoration:underline;">john@usgovtservices.com</a>.</p>
+      <h2>Your choices</h2>
+      <p>You may request a copy of information we have on file for you, ask us to correct it, or ask us to delete it (subject to records-retention requirements). Send requests to <a href="mailto:john@usgovtservices.com">john@usgovtservices.com</a>.</p>
 
-      <h2 style="font-size:26px;color:#0A2240;margin-bottom:14px;margin-top:40px;">Children</h2>
-      <p style="font-size:17px;color:#3F4A5C;line-height:1.72;margin-bottom:18px;">This website is intended for business and federal-government audiences. It is not directed to children under 13, and we do not knowingly collect information from children.</p>
+      <h2>Children</h2>
+      <p>This website is intended for business and federal-government audiences. It is not directed to children under 13, and we do not knowingly collect information from children.</p>
 
-      <h2 style="font-size:26px;color:#0A2240;margin-bottom:14px;margin-top:40px;">Updates to this policy</h2>
-      <p style="font-size:17px;color:#3F4A5C;line-height:1.72;margin-bottom:18px;">We may update this Privacy Policy from time to time. Material changes will be reflected by an updated effective date at the top of this page.</p>
+      <h2>Updates to this policy</h2>
+      <p>We may update this Privacy Policy from time to time. Material changes will be reflected by an updated effective date at the top of this page.</p>
 
-      <h2 style="font-size:26px;color:#0A2240;margin-bottom:14px;margin-top:40px;">Contact</h2>
-      <p style="font-size:17px;color:#3F4A5C;line-height:1.72;margin-bottom:40px;">US Government Services LLC<br>Naples, FL 34120 · McLean, VA<br>(703) 646-8981 &nbsp;·&nbsp; <a href="mailto:john@usgovtservices.com" style="color:#B22234;font-weight:600;" style-hover="text-decoration:underline;">john@usgovtservices.com</a></p>
-      <p style="font-size:14px;color:#6B7688;">Last updated: 2026.</p>
+      <h2>Contact</h2>
+      <p>US Government Services LLC<br>Naples, FL 34120 · McLean, VA<br>(703) 646-8981 &nbsp;·&nbsp; <a href="mailto:john@usgovtservices.com">john@usgovtservices.com</a></p>
+      <p>Last updated: 2026.</p>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-row">
+      <a class="brand" href="/#top" aria-label="US Government Services LLC, back to top">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95L12 2.6z"/></svg></span>
+        <span class="brand-text"><strong>US Government Services</strong><span>LLC &nbsp;·&nbsp; SDVOSB</span></span>
+      </a>
+      <span><a href="mailto:john@usgovtservices.com">john@usgovtservices.com</a> &nbsp;·&nbsp; <a href="tel:+17036468981">(703) 646-8981</a></span>
     </div>
-  </div>
-</section>
-
-<footer style="background:#071A33;padding:32px 0;">
-  <div style="width:100%;max-width:1160px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-    <div style="font-size:12px;color:rgba(255,255,255,.45);">© 2026 US Government Services LLC · UEI YR6VHSXZB3X4 · CAGE 1ZQW4</div>
-    <div style="display:flex;gap:20px;">
-      <a href="index.html" style="color:rgba(255,255,255,.5);font-size:13px;" style-hover="color:#fff;">Home</a>
-      <a href="accessibility.html" style="color:rgba(255,255,255,.5);font-size:13px;" style-hover="color:#fff;">Accessibility</a>
-      <a href="terms.html" style="color:rgba(255,255,255,.5);font-size:13px;" style-hover="color:#fff;">Terms</a>
+    <div class="foot-bottom">
+      <span>© <span id="yr">2026</span> US Government Services LLC. &nbsp;<a href="/privacy">Privacy</a> &nbsp;·&nbsp; <a href="/accessibility">Accessibility</a> &nbsp;·&nbsp; <a href="/terms">Terms</a></span>
+      <span class="mono">UEI YR6VHSXZB3X4 · CAGE 1ZQW4 · VetCert #94113 · NAICS 541618</span>
     </div>
   </div>
 </footer>
+<script>
+(function(){document.getElementById("yr").textContent=new Date().getFullYear();var b=document.getElementById("menuBtn"),m=document.getElementById("mobileMenu");b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu");b.textContent=o?"✕":"☰";});})();
+</script>
 </body>
 </html>

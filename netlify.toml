@@ -1,4 +1,61 @@
+# Old pages now live as sections of the one-page site
 [[redirects]]
-  from = "/"
-  to = "/index.html"
-  status = 200
+  from = "/about.html"
+  to = "/#leadership"
+  status = 301
+
+[[redirects]]
+  from = "/about"
+  to = "/#leadership"
+  status = 301
+
+[[redirects]]
+  from = "/federal-buyers.html"
+  to = "/#award-path"
+  status = 301
+
+[[redirects]]
+  from = "/federal-buyers"
+  to = "/#award-path"
+  status = 301
+
+[[redirects]]
+  from = "/capability-statement.html"
+  to = "/#capability-statements"
+  status = 301
+
+[[redirects]]
+  from = "/capability-statement"
+  to = "/#capability-statements"
+  status = 301
+
+[[redirects]]
+  from = "/construction.html"
+  to = "/#services"
+  status = 301
+
+[[redirects]]
+  from = "/construction"
+  to = "/#services"
+  status = 301
+
+[[redirects]]
+  from = "/construction-capability.html"
+  to = "/#services"
+  status = 301
+
+[[redirects]]
+  from = "/construction-capability"
+  to = "/#services"
+  status = 301
+
+[[redirects]]
+  from = "/construction-capability-statement.html"
+  to = "/#capability-statements"
+  status = 301
+
+[[redirects]]
+  from = "/construction-capability-statement"
+  to = "/#capability-statements"
+  status = 301
+
