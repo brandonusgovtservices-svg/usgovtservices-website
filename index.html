@@ -32,6 +32,7 @@
   "url": "https://usgovtservices.com/",
   "description": "SBA-certified Service-Disabled Veteran-Owned Small Business (SDVOSB) providing consulting, IT staffing and augmentation, and specialty-trade construction for federal work.",
   "telephone": "+1-703-646-8981",
+  "address": { "@type": "PostalAddress", "addressLocality": "Naples", "addressRegion": "FL", "postalCode": "34120", "addressCountry": "US" },
   "email": "john@usgovtservices.com",
   "founder": { "@type": "Person", "name": "John “Mike” Stacy", "jobTitle": "Owner and Managing Member", "sameAs": "https://www.linkedin.com/in/mike-stacy-a9578629/" },
   "identifier": [
@@ -201,7 +202,25 @@ h2{font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.15;font-weight:800;letter-sp
 .inquiry label{display:block;font-weight:700;font-size:.92rem;margin:0 0 8px}
 .inquiry select,.inquiry textarea{width:100%;font:inherit;padding:13px;border:1.5px solid #b9c9dc;background:#fff;color:#14243a;margin-bottom:18px;min-height:50px;border-radius:0}
 .inquiry textarea{min-height:104px;resize:vertical}
-.inquiry .btn{width:100%}
+.inquiry .btn{width:100%;border:0;cursor:pointer}
+.inquiry input{width:100%;font:inherit;padding:13px;border:1.5px solid #b9c9dc;background:#fff;color:#14243a;margin-bottom:18px;min-height:50px;border-radius:0}
+.inquiry .form-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 16px}
+@media(max-width:560px){.inquiry .form-row{grid-template-columns:minmax(0,1fr)}}
+.inquiry .opt{font-weight:400;color:#63788f}
+.inquiry .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.inquiry .hint a{color:#0b5cab}
+.util-call{color:#fff;font-weight:700;text-decoration:none}
+.util-call:hover{text-decoration:underline}
+nav.links a.nav-call{color:var(--blue);font-weight:800;white-space:nowrap}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.naics-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px 40px}
+.naics-group h3{font-size:1.05rem;margin:0 0 10px}
+.naics-group ul{list-style:none;margin:0;padding:0}
+.naics-group li{padding:7px 0;border-bottom:1px solid var(--line);font-size:.94rem}
+.naics-group li b{font-family:"IBM Plex Mono",ui-monospace,monospace;display:inline-block;min-width:4.4em}
+.disclaimer{font-size:.82rem;opacity:.8;margin:14px 0 0;max-width:820px}
 .inquiry .hint{font-size:.86rem;color:#63788f;margin:14px 0 0;text-align:center}
 @media(max-width:860px){.contact-grid{grid-template-columns:minmax(0,1fr);gap:44px}.inquiry{padding:28px 24px}}
 
@@ -229,7 +248,8 @@ footer .brand-text span{color:#9db4cc}
 
 <div class="utility">
   <div class="wrap">
-    <div><b>SBA-Certified SDVOSB</b> &nbsp;·&nbsp; SAM.gov active through Oct 26, 2027</div>
+    <div><b>SBA-Certified SDVOSB</b> &nbsp;·&nbsp; SAM.gov registration active</div>
+    <a class="util-call" href="tel:+17036468981">Call (703) 646-8981</a>
   </div>
 </div>
 
@@ -243,8 +263,10 @@ footer .brand-text span{color:#9db4cc}
       <a href="#services">Services</a>
       <a href="#capability-statements">Capability Statements</a>
       <a href="#leadership">Leadership</a>
+      <a href="#naics">NAICS</a>
       <a href="#award-path">Sole Source</a>
       <a href="#contact">Contact</a>
+      <a class="nav-call" href="tel:+17036468981">(703) 646-8981</a>
     </nav>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">☰</button>
   </div>
@@ -252,8 +274,10 @@ footer .brand-text span{color:#9db4cc}
     <a href="#services">Services</a>
     <a href="#capability-statements">Capability Statements</a>
     <a href="#leadership">Leadership</a>
+    <a href="#naics">NAICS</a>
     <a href="#award-path">Sole Source</a>
     <a href="#contact">Contact</a>
+    <a href="tel:+17036468981">Call (703) 646-8981</a>
   </nav>
 </header>
 
@@ -265,7 +289,7 @@ footer .brand-text span{color:#9db4cc}
       <p class="hero-kicker">SBA-Certified Service-Disabled Veteran-Owned Small Business</p>
       <h1>Consulting, IT staffing and specialty-trade construction, from an SDVOSB prime.</h1>
       <p class="hero-sub">US Government Services LLC supports federal agencies and prime contractors. Owner-led, with one point of contact per requirement.</p>
-      <a class="btn white" href="#contact">Contact Business Development</a>
+      <div class="hero-ctas"><a class="btn white" href="#contact">Contact Business Development</a><a class="btn ghost" href="tel:+17036468981">Call (703) 646-8981</a></div>
     </div>
     <div class="hero-photo hero-art" aria-hidden="true"><svg viewBox="0 0 640 600" preserveAspectRatio="xMidYMid slice"><rect width="640" height="600" fill="#0d2b55"/><path fill="#b4232e" d="M0 330h640v38H0zM0 406h640v38H0zM0 482h640v38H0zM0 558h640v42H0z"/><path fill="#f2f5f9" d="M0 368h640v38H0zM0 444h640v38H0zM0 520h640v38H0z"/><rect x="170" y="110" width="300" height="300" fill="#0a2244"/><rect x="170" y="382" width="300" height="28" fill="#b4232e"/><path fill="#fff" transform="translate(212 130) scale(9)" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95L12 2.6z"/></svg></div>
   </div>
@@ -278,7 +302,7 @@ footer .brand-text span{color:#9db4cc}
       <div class="id-cell"><small>Unique Entity ID (UEI)</small><span class="id-value">YR6VHSXZB3X4 <button class="copy-btn" type="button" data-copy="YR6VHSXZB3X4" aria-label="Copy UEI">COPY</button></span></div>
       <div class="id-cell"><small>CAGE Code</small><span class="id-value">1ZQW4 <button class="copy-btn" type="button" data-copy="1ZQW4" aria-label="Copy CAGE code">COPY</button></span></div>
       <div class="id-cell"><small>SBA VetCert</small><span class="id-value">#94113</span></div>
-      <div class="id-cell"><small>SAM.gov Registration</small><span class="id-value">Active through Oct 26, 2027</span></div>
+      <div class="id-cell"><small>SAM.gov Registration</small><span class="id-value">Active</span></div>
       <div class="id-cell"><small>Primary NAICS</small><span class="id-value">541618</span></div>
     </div>
   </div>
@@ -315,7 +339,7 @@ footer .brand-text span{color:#9db4cc}
       </div>
       <div class="lane">
         <h3>Specialty-trade construction</h3>
-        <p>Specialty-trade work for federal facilities, under 15 SAM-registered trade NAICS codes, with qualified trade partners.</p>
+        <p>Specialty-trade work for federal facilities, under the 15 SAM-registered specialty-trade NAICS codes listed below, with qualified trade partners.</p>
         <ul>
           <li>Electrical, plumbing &amp; HVAC <span>Facility repair, alteration, and build-out.</span></li>
           <li>Roofing, masonry &amp; exterior <span>Roofing, masonry, glazing, siding, and exterior trades.</span></li>
@@ -344,11 +368,20 @@ footer .brand-text span{color:#9db4cc}
       <div class="download-row">
         <div>
           <h3>Construction Capability Statement</h3>
-          <p>Specialty-trade construction, 15 SAM-registered trade codes.</p>
+          <p>Specialty-trade construction: the 15 238-series NAICS codes listed below.</p>
         </div>
         <button class="btn" type="button" data-pdf="construction">Download PDF</button>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- NAICS -->
+<section id="naics" aria-labelledby="naics-h">
+  <div class="wrap">
+    <h2 id="naics-h">NAICS codes</h2>
+    <p class="sec-intro">All 36 codes registered in SAM.gov under UEI YR6VHSXZB3X4, as listed in <a href="https://search.certifications.sba.gov/profile/YR6VHSXZB3X4/1ZQW4" target="_blank" rel="noopener">SBA's Small Business Search</a>. Primary NAICS: 541618. SBA shows the company as small under each code.</p>
+    <div class="naics-grid"><div class="naics-group"><h3>Consulting and management</h3><ul><li><b>541618</b> Other Management Consulting Services (primary)</li><li><b>541611</b> Administrative Management and General Management Consulting Services</li><li><b>541612</b> Human Resources Consulting Services</li><li><b>541613</b> Marketing Consulting Services</li><li><b>541614</b> Process, Physical Distribution and Logistics Consulting Services</li></ul></div><div class="naics-group"><h3>IT and telecommunications</h3><ul><li><b>541511</b> Custom Computer Programming Services</li><li><b>541512</b> Computer Systems Design Services</li><li><b>541513</b> Computer Facilities Management Services</li><li><b>541519</b> Other Computer Related Services</li><li><b>518210</b> Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services</li><li><b>519290</b> Web Search Portals and All Other Information Services</li><li><b>517810</b> All Other Telecommunications</li></ul></div><div class="naics-group"><h3>Specialty-trade construction (15)</h3><ul><li><b>238140</b> Masonry Contractors</li><li><b>238150</b> Glass and Glazing Contractors</li><li><b>238160</b> Roofing Contractors</li><li><b>238170</b> Siding Contractors</li><li><b>238190</b> Other Foundation, Structure, and Building Exterior Contractors</li><li><b>238210</b> Electrical Contractors and Other Wiring Installation Contractors</li><li><b>238220</b> Plumbing, Heating, and Air-Conditioning Contractors</li><li><b>238290</b> Other Building Equipment Contractors</li><li><b>238310</b> Drywall and Insulation Contractors</li><li><b>238320</b> Painting and Wall Covering Contractors</li><li><b>238330</b> Flooring Contractors</li><li><b>238340</b> Tile and Terrazzo Contractors</li><li><b>238390</b> Other Building Finishing Contractors</li><li><b>238910</b> Site Preparation Contractors</li><li><b>238990</b> All Other Specialty Trade Contractors</li></ul></div><div class="naics-group"><h3>Heavy and civil construction</h3><ul><li><b>237110</b> Water and Sewer Line and Related Structures Construction</li><li><b>237130</b> Power and Communication Line and Related Structures Construction</li><li><b>237210</b> Land Subdivision</li><li><b>237310</b> Highway, Street, and Bridge Construction</li></ul></div><div class="naics-group"><h3>Transportation</h3><ul><li><b>484110</b> General Freight Trucking, Local</li><li><b>484121</b> General Freight Trucking, Long-Distance, Truckload</li><li><b>484122</b> General Freight Trucking, Long-Distance, Less Than Truckload</li><li><b>484210</b> Used Household and Office Goods Moving</li><li><b>484220</b> Specialized Freight (except Used Goods) Trucking, Local</li></ul></div></div>
   </div>
 </section>
 
@@ -396,14 +429,24 @@ footer .brand-text span{color:#9db4cc}
           <div class="contact-line"><small>Business Development</small><span class="who"><b>Brandon Michael Stacy</b><em>SVP, Business Development</em><a href="mailto:brandon@usgovtservices.com">brandon@usgovtservices.com</a></span></div>
           <div class="contact-line"><small>Owner</small><a href="mailto:john@usgovtservices.com">john@usgovtservices.com</a></div>
           <div class="contact-line"><small>Phone</small><a href="tel:+17036468981">(703) 646-8981</a></div>
-          <div class="contact-line"><small>Location</small><b>Naples, Florida (headquarters)<br>McLean, Virginia (DC-area office)</b></div>
+          <div class="contact-line"><small>Location</small><b>Naples, FL 34120 (headquarters)<br>McLean, VA (DC-area office)</b></div>
         </div>
       </div>
-      <div class="inquiry">
+      <form class="inquiry" name="inquiry" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="company_url">
         <h3>Start an inquiry</h3>
-        <p>This opens your email app, addressed to business development and copied to the owner. Nothing sends until you press send. No email app? Write to brandon@usgovtservices.com.</p>
+        <p>Send this form and it reaches business development and the owner. You'll see a confirmation page right after.</p>
+        <input type="hidden" name="form-name" value="inquiry" />
+        <p class="hp" aria-hidden="true"><label>Leave this empty <input name="company_url" tabindex="-1" autocomplete="off" /></label></p>
+        <div class="form-row">
+          <div><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required /></div>
+          <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required /></div>
+        </div>
+        <div class="form-row">
+          <div><label for="f-phone">Phone <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" /></div>
+          <div><label for="f-company">Agency or company</label><input id="f-company" name="company" type="text" autocomplete="organization" required /></div>
+        </div>
         <label for="topic">I’m contacting you about</label>
-        <select id="topic">
+        <select id="topic" name="topic">
           <option value="Consulting">Consulting</option>
           <option value="IT staffing requirement">IT staffing requirement</option>
           <option value="Other IT requirement">Other IT requirement</option>
@@ -414,9 +457,10 @@ footer .brand-text span{color:#9db4cc}
           <option value="Other">Other</option>
         </select>
         <label for="message">Your message</label>
-        <textarea id="message" placeholder="Agency or company, requirement summary, timeline…"></textarea>
-        <a class="btn" id="inquiryBtn" href="mailto:brandon@usgovtservices.com?cc=john@usgovtservices.com">Open Email to Business Development</a>
-      </div>
+        <textarea id="message" name="message" required placeholder="Requirement summary, timeline, solicitation number if any…"></textarea>
+        <button class="btn" type="submit">Send Inquiry</button>
+        <p class="hint">Prefer email or phone? <a id="inquiryBtn" href="mailto:brandon@usgovtservices.com?cc=john@usgovtservices.com">Email business development</a> or call <a href="tel:+17036468981">(703) 646-8981</a>. See our <a href="/privacy">Privacy Policy</a>.</p>
+      </form>
     </div>
   </div>
 </section>
@@ -435,6 +479,7 @@ footer .brand-text span{color:#9db4cc}
       <span>© <span id="yr">2026</span> US Government Services LLC. &nbsp;<a href="/privacy">Privacy</a> &nbsp;·&nbsp; <a href="/accessibility">Accessibility</a> &nbsp;·&nbsp; <a href="/terms">Terms</a></span>
       <span class="mono">UEI YR6VHSXZB3X4 · CAGE 1ZQW4 · VetCert #94113 · NAICS 541618</span>
     </div>
+    <p class="disclaimer">Naples, FL 34120 (headquarters) &nbsp;·&nbsp; McLean, VA (DC-area office) &nbsp;·&nbsp; US Government Services LLC is a privately owned small business. It is not a U.S. Government agency and is not affiliated with or endorsed by the U.S. Government.</p>
   </div>
 </footer>
 
@@ -558,10 +603,12 @@ footer .brand-text span{color:#9db4cc}
       {t:"John \"Mike\" Stacy, Owner and Managing Member - Master Army Aviator and retired Army officer; 25 years as Senior Vice President of Business Development, Burdeshaw Associates; former Vice President of Marketing, Bombardier; Board of Directors, SMI; Senior Advisory Board, All Purpose Networks.",s:9.5,wrap:104,gap:2},
       {t:"As a newer federal prime, US Government Services does not claim corporate federal past performance.",s:9.5,color:GRAY,wrap:104,gap:5},
       {t:"CONTACT",s:10,b:true,color:NAVY,gap:12},
-      {t:"Brandon Michael Stacy, SVP, Business Development  |  brandon@usgovtservices.com  |  john@usgovtservices.com  |  (703) 646-8981",s:9.5,wrap:104,gap:2}
+      {t:"Brandon Michael Stacy, SVP, Business Development  |  brandon@usgovtservices.com  |  john@usgovtservices.com  |  (703) 646-8981",s:9.5,wrap:104,gap:2},
+      {t:"Naples, FL 34120 (headquarters)  |  McLean, VA (DC-area office)  |  usgovtservices.com",s:9.5,wrap:104,gap:5},
+      {t:"US Government Services LLC is a privately owned small business. It is not a U.S. Government agency and is not affiliated with or endorsed by the U.S. Government.",s:8.5,color:GRAY,wrap:118,gap:2}
     ];
   }
-  var companyLine="UEI YR6VHSXZB3X4  |  CAGE 1ZQW4  |  SBA VetCert #94113  |  SAM.gov Active through Oct 26, 2027";
+  var companyLine="UEI YR6VHSXZB3X4  |  CAGE 1ZQW4  |  SBA VetCert #94113  |  SAM.gov Active  |  Naples, FL 34120 (HQ)";
   var soleLine="Contracting paths: FAR 19.1406 SDVOSB sole-source up to $5M; VA Veterans First sole-source up to $5M. Both include options; conditions apply and the contracting officer decides.";
   var statements={
     it:{
@@ -599,7 +646,7 @@ footer .brand-text span{color:#9db4cc}
         {t:"238190 Other Foundation/Structure/Exterior  |  238210 Electrical  |  238220 Plumbing/HVAC",s:9.5,gap:3},
         {t:"238290 Other Building Equipment  |  238310 Drywall & Insulation  |  238320 Painting & Wall Covering",s:9.5,gap:3},
         {t:"238330 Flooring  |  238340 Tile & Terrazzo  |  238390 Other Building Finishing",s:9.5,gap:3},
-        {t:"238910 Site Preparation  |  238990 All Other Specialty Trade  |  Company primary NAICS: 541618",s:9.5,gap:3},
+        {t:"238910 Site Preparation  |  238990 All Other Specialty Trade  |  Company primary NAICS: 541618 (full list of 36 codes at usgovtservices.com)",s:9.5,gap:3},
         {t:soleLine,s:9.5,color:GRAY,wrap:104,gap:8}
       ]).concat(footerLines())
     }
